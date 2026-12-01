@@ -1,22 +1,28 @@
 # Rafael Machado | Landing Page
 
-Projeto de desenvolvimento de uma landing page para apresentação profissional de Rafael Machado, corretor de imóveis.
+Projeto de desenvolvimento de uma landing page para apresentar o perfil profissional de Rafael Machado, corretor de imóveis.
 
-A proposta foi criar uma página que valorizasse sua imagem profissional e proporcionasse uma apresentação clara e atrativa ao visitante, tendo o **vídeo de apresentação como principal elemento da experiência**.
+A proposta foi criar uma página que valorizasse sua imagem profissional, utilizando o vídeo de apresentação como principal destaque para transmitir sua trajetória e aproximar o público do seu trabalho.
 
-Além do destaque audiovisual, o site reúne informações sobre sua trajetória profissional, avaliações de clientes e canais de contato, organizados para oferecer uma navegação simples e aproximar potenciais clientes do corretor.
+🔗 [**Acessar a Landing Page**](https://nandin08.github.io/Rafael-Machado/)
 
-### Sobre o desenvolvimento
+## 🚀 Funcionalidades
 
-Neste projeto, fiquei responsável pela estruturação e desenvolvimento da página, trabalhando na organização das informações, hierarquia das seções e construção visual da interface.
+- Vídeo de apresentação em destaque.
+- Seção dedicada ao perfil e à trajetória profissional do corretor.
+- Apresentação de avaliações e depoimentos de clientes.
+- Links para contato pelo WhatsApp e Instagram.
+- Navegação entre as diferentes seções da página.
 
-O objetivo foi transformar diferentes informações sobre o profissional em uma apresentação digital coesa, com foco em comunicação, identidade e facilidade de acesso.
-
-### Tecnologias utilizadas
+## 💻 Tecnologias
 
 - HTML5
 - CSS3
 
-### Acesse o projeto
+## 📌 Status
 
-[🌐 Visualizar Landing Page — Rafael Machado](https://nandin08.github.io/Rafael-Machado/)
+**Finalizado.** ✅
+
+Este projeto foi desenvolvido com o objetivo de transformar a apresentação profissional de um corretor de imóveis em uma experiência digital mais organizada e atrativa.
+
+Durante o desenvolvimento, trabalhei na estruturação do conteúdo, organização visual das seções e construção da interface, buscando alinhar o design à proposta de apresentação do profissional.
